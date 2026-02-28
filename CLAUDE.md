@@ -48,6 +48,10 @@ The central record is `CompanyGoldenRecord` (Pydantic v2). Key sub-models:
 
 The LangGraph state wraps this record and carries the diff, tier decisions, and provenance through the pipeline.
 
+  - 500 Global site https://500.co/portfolio = one-time seed to bootstrap the record
+  - Tier 3 agent = the ongoing source of truth from that point forward
+  - CompanyGoldenRecord = current best-known state, regardless of which source last updated it
+
 ## Human-in-the-Loop
 
 After Tier 3 runs, the pipeline checkpoints and waits. FastAPI exposes an endpoint the frontend calls when a human accepts or rejects the proposed update. On accept, the `CompanyGoldenRecord` is patched with the new data.

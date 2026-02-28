@@ -24,3 +24,9 @@ This is a technical challenge for 500 Global, I need to polish my design decisio
 ## Stack
 - FastAPI
 - LangGraph
+
+
+## How it works
+  - 500 Global site https://500.co/portfolio = one-time seed to bootstrap the record
+  - Tier 3 agent = the ongoing source of truth from that point forward
+  - CompanyGoldenRecord = current best-known state, regardless of which source last updated it
